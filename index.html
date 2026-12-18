@@ -977,17 +977,17 @@
       <!-- Lista de Links Oficiais -->
       <section class="links-stack" aria-label="Links em destaque">
 
-        <!-- Link 1: Achadinhos da Ná #3 (Com Setas de Ação e Destaque) -->
-        <div class="link-card card-featured" onclick="openLink('https://chat.whatsapp.com/JtIppyVDUQX6XmwEcKdgzH?mode=gi_t', event)">
-          <span class="card-badge-tag">🔥 VIP • GRUPO #3 ➔</span>
+        <!-- Link Único: Achadinhos da Ná (Com Setas de Ação e Destaque) -->
+        <div class="link-card card-featured" onclick="openLink('https://achadosdanadia.lucreshop.com.br/whatsapp/sDPfMAN', event)">
+          <span class="card-badge-tag">🔥 VIP • GRUPO WHATSAPP ➔</span>
           <img 
             src="https://ugc.production.linktr.ee/420984bc-4b91-45e7-bf02-ab0d10613363_817663376-2377454673062570-6935756174587585900-n.jpeg?io=true&size=thumbnail-stack_v1_0" 
-            alt="Achadinhos da Ná #3" 
+            alt="Achadinhos da Ná" 
             class="link-thumb"
             loading="lazy"
           />
           <div class="link-content">
-            <span class="link-title">🔎 Achadinhos da Ná #3 ➔</span>
+            <span class="link-title">🔎 Achadinhos da Ná ➔</span>
             <span class="link-subtitle">Grupo VIP no WhatsApp (Ofertas e Bugs)</span>
           </div>
           <!-- Seta de Ação em Círculo -->
@@ -997,53 +997,6 @@
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
           </div>
-        </div>
-
-        <!-- Link 2: Achadinhos de Natal -->
-        <div class="link-card" onclick="openLink('https://chat.whatsapp.com/GjeBhGdsJPS2vqP1vjzj91?mode=gi_t', event)">
-          <div class="link-thumb-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.287-1.288L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.287Z"/>
-            </svg>
-          </div>
-          <div class="link-content">
-            <span class="link-title">Achadinhos de Natal 🎄🎅🏼</span>
-            <span class="link-subtitle">Grupo Temporário com Promoções Especiais</span>
-          </div>
-          <button 
-            type="button" 
-            class="link-menu-btn" 
-            aria-label="Compartilhar link Achadinhos de Natal"
-            onclick="triggerLinkShare('Achadinhos de Natal 🎄🎅🏼 GRUPO TEMPORÁRIO', 'https://chat.whatsapp.com/GjeBhGdsJPS2vqP1vjzj91?mode=gi_t', event)"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Link 3: Contato Comercial / Parcerias -->
-        <div class="link-card" onclick="openLink('mailto:contato.nadiapancote@yahoo.com', event)">
-          <div class="link-thumb-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect width="20" height="16" x="2" y="4" rx="2"/>
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-            </svg>
-          </div>
-          <div class="link-content">
-            <span class="link-title">💌 Parcerias & Publicidade</span>
-            <span class="link-subtitle">contato.nadiapancote@yahoo.com</span>
-          </div>
-          <button 
-            type="button" 
-            class="link-menu-btn" 
-            aria-label="Compartilhar Parcerias & Publicidade"
-            onclick="triggerLinkShare('💌 Parcerias & Publicidade', 'mailto:contato.nadiapancote@yahoo.com', event)"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
-            </svg>
-          </button>
         </div>
 
       </section>
@@ -1198,7 +1151,7 @@
       }
 
       const leadEventId = generateEventId('lead');
-      const contentName = url.includes('chat.whatsapp.com') ? 'Grupo WhatsApp Achadinhos' : 'Clique Link';
+      const contentName = url.includes('whatsapp') ? 'Grupo WhatsApp Achadinhos' : 'Clique Link';
       const customData = {
         content_name: contentName,
         content_category: 'Link in Bio'
